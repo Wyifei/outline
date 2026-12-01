@@ -1,0 +1,10 @@
+{
+  "name": "outline",
+  "deploy": {
+    // Amplify Gen 3 reads this file, not amplify.yml. The build image's global
+    // Yarn is 1.22.22, so run Yarn 4.11.0 from package.json "packageManager"
+    // through Corepack (bundled with the build's Node.js 24).
+    "install": "corepack yarn install --immutable",
+    "build": "corepack yarn build"
+  }
+}
